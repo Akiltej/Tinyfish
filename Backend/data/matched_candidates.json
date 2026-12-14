@@ -1,0 +1,362 @@
+{
+    "product_query": "Samsung Galaxy S25 12GB 256GB Icyblue",
+    "requested_specs": {
+        "ram": 12,
+        "storage": 256,
+        "colour": "icyblue"
+    },
+    "retailers": {
+        "Amazon": {
+            "search_status": "ok",
+            "candidate_count": 3,
+            "matched_count": 1,
+            "candidates": [
+                {
+                    "retailer": "Amazon",
+                    "title": "Samsung Galaxy S25 5G (ICY Blue, 12GB RAM, 128GB Storage) | Snapdragon 8 Elite for Galaxy Processor | 50MP + 10MP + 12MP Triple Camera | 12MP Front Camera | 6.2\" Full HD+ Display | 4000mAh Battery : Amazon.in: Electronics",
+                    "url": "https://amazon.in/Samsung-Galaxy-S25-5G-Snapdragon/dp/B0H3FCSY5T/ref=sr_1_1?hvexpln=0&hvocijid=1203465866369983509--&mcid=1f169b9f192838f2bb2052ef0615ab8a&sr=8-1",
+                    "snippet": "efficiency for gaming, multitasking, AI-powered features, and demanding applications. The combination of 12GB RAM and 256GB internal storage ensures smooth operation and ample space for your content.",
+                    "verified": false,
+                    "match_status": "rejected_variant",
+                    "match_reasons": [
+                        "Storage mismatch. Found: [128]"
+                    ],
+                    "observed_specs": {
+                        "ram": 12,
+                        "storage_values": [
+                            128
+                        ],
+                        "colour_text": "samsunggalaxys255gicyblue12gbram128gbstoragesnapdragon8eliteforgalaxyprocessor50mp10mp12mptriplecamera12mpfrontcamera62fullhddisplay4000mahbatteryamazoninelectronicsefficiencyforgamingmultitaskingaipoweredfeaturesanddemandingapplicationsthecombinationof12gbramand256gbinternalstorageensuressmoothoperationandamplespaceforyourcontent"
+                    }
+                },
+                {
+                    "retailer": "Amazon",
+                    "title": "Samsung Galaxy S25 5G (Icyblue, 12GB RAM, 256GB ...",
+                    "url": "https://www.amazon.in/Samsung-Icyblue-Storage-Snapdragon-Display/dp/B0H2J3PRKV",
+                    "snippet": "Samsung Galaxy S25 5G (Icyblue, 12GB RAM, 256GB Storage) | Snapdragon 8 Elite for Galaxy | 50MP Triple Camera | 12MP Front Camera | 6.2\" Full HD+ Display ...",
+                    "verified": false,
+                    "match_status": "candidate_match",
+                    "match_reasons": [
+                        "Product identity and requested specifications match."
+                    ],
+                    "observed_specs": {
+                        "ram": 12,
+                        "storage_values": [
+                            256
+                        ],
+                        "colour_text": "samsunggalaxys255gicyblue12gbram256gbsamsunggalaxys255gicyblue12gbram256gbstoragesnapdragon8eliteforgalaxy50mptriplecamera12mpfrontcamera62fullhddisplay"
+                    }
+                },
+                {
+                    "retailer": "Amazon",
+                    "title": "Amazon.in : s25 edge price",
+                    "url": "https://amazon.in/s?hvdvcmdl=&hvexpln=0&hvlocint=&hvocijid=2134641149950912023--&hvpone=&hvpos=&hvptwo=&ie=UTF8&index=aps&keywords=s25+edge+price&mcid=09ae5dfb46f73e1e89236f0fc0b19a5c",
+                    "snippet": "[## Samsung Galaxy S25 5G (Icyblue, 12GB RAM, 256GB Storage) | Snapdragon 8 Elite for Galaxy | 50MP Triple Camera | 12MP Front Camera | 6.2\" Full HD+ Display | 4000mAh",
+                    "verified": false,
+                    "match_status": "rejected_non_product_page",
+                    "match_reasons": [
+                        "Not a recognised product detail page."
+                    ],
+                    "observed_specs": {
+                        "ram": 12,
+                        "storage_values": [
+                            256
+                        ],
+                        "colour_text": "amazonins25edgepricesamsunggalaxys255gicyblue12gbram256gbstoragesnapdragon8eliteforgalaxy50mptriplecamera12mpfrontcamera62fullhddisplay4000mah"
+                    }
+                }
+            ]
+        },
+        "Flipkart": {
+            "search_status": "ok",
+            "candidate_count": 5,
+            "matched_count": 1,
+            "candidates": [
+                {
+                    "retailer": "Flipkart",
+                    "title": "S25- Buy Products Online at Best Price in India - All Categories | Flipkart.com",
+                    "url": "https://flipkart.com/search?as=off&as-show=on&q=s25",
+                    "snippet": "Samsung Galaxy S25 5G Snapdragon (Icyblue, 256 GB)\n12 GB RAM\n(6,830)",
+                    "verified": false,
+                    "match_status": "rejected_non_product_page",
+                    "match_reasons": [
+                        "Not a recognised product detail page."
+                    ],
+                    "observed_specs": {
+                        "ram": 12,
+                        "storage_values": [
+                            256
+                        ],
+                        "colour_text": "s25buyproductsonlineatbestpriceinindiaallcategoriesflipkartcomsamsunggalaxys255gsnapdragonicyblue256gb12gbram6830"
+                    }
+                },
+                {
+                    "retailer": "Flipkart",
+                    "title": "Samsung Galaxy S25 5G (256 GB Storage, 12 GB RAM) Online at Best Price On Flipkart.com",
+                    "url": "https://flipkart.com/samsung-galaxy-s25-5g-snapdragon-icyblue-256-gb/p/itmb4ce5781b8a3b",
+                    "snippet": "# Samsung Galaxy S25 5G Snapdragon (Icyblue, 256 GB) (12 GB RAM)\nBuy at ₹61,749\nApply offers for maximum savings\n₹61,749\nLowest price for you\nOR\n\n12 GB RAM | 256 GB ROM",
+                    "verified": false,
+                    "match_status": "candidate_match",
+                    "match_reasons": [
+                        "Product identity and requested specifications match."
+                    ],
+                    "observed_specs": {
+                        "ram": 12,
+                        "storage_values": [
+                            256
+                        ],
+                        "colour_text": "samsunggalaxys255g256gbstorage12gbramonlineatbestpriceonflipkartcomsamsunggalaxys255gsnapdragonicyblue256gb12gbrambuyat61749applyoffersformaximumsavings61749lowestpriceforyouor12gbram256gbrom"
+                    }
+                },
+                {
+                    "retailer": "Flipkart",
+                    "title": "Samsung Galaxy S25 5G (512 GB Storage, 12 GB RAM) Online at Best Price On Flipkart.com",
+                    "url": "https://flipkart.com/samsung-galaxy-s25-5g-icyblue-512-gb/p/itm859ebd4b08d31",
+                    "snippet": "Selected Color:\nIcyblue\n\nVariant:\n512 GB + 12 GB\n128 GB + 12 GB\n↓24%\n74,999\n₹56,999\n256 GB + 12 GB\n↓22%\n80,999\n₹62,999\n512 GB + 12 GB\nOut of stock",
+                    "verified": false,
+                    "match_status": "rejected_variant",
+                    "match_reasons": [
+                        "Storage mismatch. Found: [512]"
+                    ],
+                    "observed_specs": {
+                        "ram": 12,
+                        "storage_values": [
+                            512
+                        ],
+                        "colour_text": "samsunggalaxys255g512gbstorage12gbramonlineatbestpriceonflipkartcomselectedcoloricybluevariant512gb12gb128gb12gb247499956999256gb12gb228099962999512gb12gboutofstock"
+                    }
+                },
+                {
+                    "retailer": "Flipkart",
+                    "title": "Samsung S25 5G (256 GB Storage, 12 GB RAM) Online at Best Price On Flipkart.com",
+                    "url": "https://flipkart.com/samsung-s25-5g-icy-blue-256-gb/p/itm5d9dc798d05bb",
+                    "snippet": "# Samsung S25 5G (Icy Blue, 256 GB) (12 GB RAM)\n\n12 GB RAM | 256 GB ROM",
+                    "verified": false,
+                    "match_status": "needs_review",
+                    "match_reasons": [
+                        "Some model identity terms are unconfirmed: galaxy"
+                    ],
+                    "observed_specs": {
+                        "ram": 12,
+                        "storage_values": [
+                            256
+                        ],
+                        "colour_text": "samsungs255g256gbstorage12gbramonlineatbestpriceonflipkartcomsamsungs255gicyblue256gb12gbram12gbram256gbrom"
+                    }
+                },
+                {
+                    "retailer": "Flipkart",
+                    "title": "Samsung Galaxy S25 5G (128 GB Storage, 12 GB RAM) Online at Best Price On Flipkart.com",
+                    "url": "https://flipkart.com/samsung-galaxy-s25-5g-icyblue-128-gb/p/itm7a861a461bc3c?entryMethod=23459573220&tgi=sem_1_G_11214002_g_search__792939238969____c_______",
+                    "snippet": "![](https://rukminim2.flixcart.com/www/112/112/promos/25/04/2019/0049b8f4-06f2-4488-93e1-f64f194b6415.png?q=90)",
+                    "verified": false,
+                    "match_status": "rejected_variant",
+                    "match_reasons": [
+                        "Storage mismatch. Found: [128]"
+                    ],
+                    "observed_specs": {
+                        "ram": 12,
+                        "storage_values": [
+                            128
+                        ],
+                        "colour_text": "samsunggalaxys255g128gbstorage12gbramonlineatbestpriceonflipkartcomhttpsrukminim2flixcartcomwww112112promos250420190049b8f406f2448893e1f64f194b6415pngq90"
+                    }
+                }
+            ]
+        },
+        "Croma": {
+            "search_status": "ok",
+            "candidate_count": 5,
+            "matched_count": 1,
+            "candidates": [
+                {
+                    "retailer": "Croma",
+                    "title": "Samsung Galaxy S25 review",
+                    "url": "https://croma.com/unboxed/samsung-galaxy-s25-review",
+                    "snippet": "phones, we got a chance to take the [Samsung Galaxy S25](https://www.croma.com/samsung-galaxy-s25-5g-12gb-ram-256gb-icyblue-/p/313341) for a spin, and we have to say, it’s one of the best compact",
+                    "verified": false,
+                    "match_status": "rejected_non_product_page",
+                    "match_reasons": [
+                        "Not a recognised product detail page."
+                    ],
+                    "observed_specs": {
+                        "ram": null,
+                        "storage_values": [
+                            256
+                        ],
+                        "colour_text": "samsunggalaxys25reviewphoneswegotachancetotakethesamsunggalaxys25httpswwwcromacomsamsunggalaxys255g12gbram256gbicybluep313341foraspinandwehavetosayitsoneofthebestcompact"
+                    }
+                },
+                {
+                    "retailer": "Croma",
+                    "title": "iQOO 15 vs Samsung Galaxy S25: Which flagship to choose?",
+                    "url": "https://croma.com/unboxed/iqoo-15-vs-samsung-galaxy-s25",
+                    "snippet": "But it rivals Samsung’s [Galaxy S25](https://www.croma.com/samsung-galaxy-s25-5g-12gb-ram-256gb-icyblue-/p/313341) for its asking price, and that’s what has made many buyers confused between the two.",
+                    "verified": false,
+                    "match_status": "rejected_non_product_page",
+                    "match_reasons": [
+                        "Not a recognised product detail page."
+                    ],
+                    "observed_specs": {
+                        "ram": null,
+                        "storage_values": [
+                            256
+                        ],
+                        "colour_text": "iqoo15vssamsunggalaxys25whichflagshiptochoosebutitrivalssamsungsgalaxys25httpswwwcromacomsamsunggalaxys255g12gbram256gbicybluep313341foritsaskingpriceandthatswhathasmademanybuyersconfusedbetweenthetwo"
+                    }
+                },
+                {
+                    "retailer": "Croma",
+                    "title": "Buy SAMSUNG Galaxy S25 5G (12GB RAM, 256GB, Icyblue) Online - Croma",
+                    "url": "https://croma.com/samsung-galaxy-s25-5g-12gb-ram-256gb-icyblue-/p/313341",
+                    "snippet": "- ### Storage Specifications\n#### Internal Storage\n256GB\n#### Memory Card Supported\nNo\n#### OTG Support\nYes\n#### RAM\n12GB\n\ngaming experiences. Combined with 12GB of RAM, this phone handles",
+                    "verified": false,
+                    "match_status": "candidate_match",
+                    "match_reasons": [
+                        "Product identity and requested specifications match."
+                    ],
+                    "observed_specs": {
+                        "ram": 12,
+                        "storage_values": [
+                            256
+                        ],
+                        "colour_text": "buysamsunggalaxys255g12gbram256gbicyblueonlinecromastoragespecificationsinternalstorage256gbmemorycardsupportednootgsupportyesram12gbgamingexperiencescombinedwith12gboframthisphonehandles"
+                    }
+                },
+                {
+                    "retailer": "Croma",
+                    "title": "Top 5 slim phones in 2025 | Croma Unboxed",
+                    "url": "https://croma.com/unboxed/5-slim-phones-you-can-buy-right-now",
+                    "snippet": "## SAMSUNG Galaxy S25 5G (12GB RAM, 256GB, Icyblue)\n### Price\n[Buy now](https://www.croma.com/samsung-galaxy-s25-5g-12gb-ram-256gb-icyblue-/p/313341)\n\nGalaxy S25 Edge 5G (12GB RAM, 512GB,",
+                    "verified": false,
+                    "match_status": "rejected_non_product_page",
+                    "match_reasons": [
+                        "Not a recognised product detail page."
+                    ],
+                    "observed_specs": {
+                        "ram": 12,
+                        "storage_values": [
+                            256,
+                            256,
+                            512
+                        ],
+                        "colour_text": "top5slimphonesin2025cromaunboxedsamsunggalaxys255g12gbram256gbicybluepricebuynowhttpswwwcromacomsamsunggalaxys255g12gbram256gbicybluep313341galaxys25edge5g12gbram512gb"
+                    }
+                },
+                {
+                    "retailer": "Croma",
+                    "title": "Black Friday Sale 2025: Deals on Samsung devices you cannot miss",
+                    "url": "https://croma.com/unboxed/black-friday-sale-2025-deals-on-samsung-devices-you-cannot-miss",
+                    "snippet": "### Samsung Galaxy S25\nThe Samsung Galaxy S25, originally priced at Rs 80,999, is now available at Rs 75,999 during the Black Friday Sale. This includes a Rs 5,000 cashback, making it a great deal",
+                    "verified": false,
+                    "match_status": "rejected_non_product_page",
+                    "match_reasons": [
+                        "Not a recognised product detail page."
+                    ],
+                    "observed_specs": {
+                        "ram": null,
+                        "storage_values": [],
+                        "colour_text": "blackfridaysale2025dealsonsamsungdevicesyoucannotmisssamsunggalaxys25thesamsunggalaxys25originallypricedatrs80999isnowavailableatrs75999duringtheblackfridaysalethisincludesars5000cashbackmakingitagreatdeal"
+                    }
+                }
+            ]
+        },
+        "Reliance Digital": {
+            "search_status": "ok",
+            "candidate_count": 5,
+            "matched_count": 1,
+            "candidates": [
+                {
+                    "retailer": "Reliance Digital",
+                    "title": "Reliance Digital | www.reliancedigital.in",
+                    "url": "https://reliancedigital.in/c/resource-center/bg/samsung-galaxy-s25-full-specs",
+                    "snippet": "## Storage\n-12 GB RAM\n-256 GB internal storage\n-Available storage: 223.5 GB\n\n## Colors\nMultiple colour options such as\n-Icyblue\n-Navy\n-Silver Shadow\n-Mint\n-Blueblack\n-Coralred\n-Pinkgold",
+                    "verified": false,
+                    "match_status": "rejected_non_product_page",
+                    "match_reasons": [
+                        "Not a recognised product detail page."
+                    ],
+                    "observed_specs": {
+                        "ram": 12,
+                        "storage_values": [
+                            256
+                        ],
+                        "colour_text": "reliancedigitalwwwreliancedigitalinstorage12gbram256gbinternalstorageavailablestorage2235gbcolorsmultiplecolouroptionssuchasicybluenavysilvershadowmintblueblackcoralredpinkgold"
+                    }
+                },
+                {
+                    "retailer": "Reliance Digital",
+                    "title": "Samsung Smartphones - Flat 10% Off*",
+                    "url": "https://reliancedigital.in/collection/mns-samsung-s25-series-251028",
+                    "snippet": "[ Samsung Galaxy S25 5G 256 GB, 12 GB RAM, Icyblue, Mobile Phone ](https://reliancedigital.in/product/samsung-galaxy-s25-5g-256-gb-12-gb-ram-blue-mobile-phone-m69df8-8850621)\n₹84,999.00",
+                    "verified": false,
+                    "match_status": "rejected_non_product_page",
+                    "match_reasons": [
+                        "Not a recognised product detail page."
+                    ],
+                    "observed_specs": {
+                        "ram": 12,
+                        "storage_values": [
+                            256
+                        ],
+                        "colour_text": "samsungsmartphonesflat10offsamsunggalaxys255g256gb12gbramicybluemobilephonehttpsreliancedigitalinproductsamsunggalaxys255g256gb12gbrambluemobilephonem69df888506218499900"
+                    }
+                },
+                {
+                    "retailer": "Reliance Digital",
+                    "title": "Buy Samsung Galaxy S25 5G 256 GB, 12 GB RAM, Icyblue, Mobile Phone at Reliance Digital",
+                    "url": "https://reliancedigital.in/product/samsung-galaxy-s25-5g-256-gb-12-gb-ram-blue-mobile-phone-m69df8-8850621",
+                    "snippet": "# Samsung Galaxy S25 5G 256 GB, 12 GB RAM, Icyblue, Mobile Phone\nMRP ₹84,999.00\n\nGB\n### Delivery Related\n### Key Features\n- Storage: 12 GB RAM, 256 GB Internal Memory\n- Display: 15.64 cm (6.2",
+                    "verified": false,
+                    "match_status": "candidate_match",
+                    "match_reasons": [
+                        "Product identity and requested specifications match."
+                    ],
+                    "observed_specs": {
+                        "ram": 12,
+                        "storage_values": [
+                            256
+                        ],
+                        "colour_text": "buysamsunggalaxys255g256gb12gbramicybluemobilephoneatreliancedigitalsamsunggalaxys255g256gb12gbramicybluemobilephonemrp8499900gbdeliveryrelatedkeyfeaturesstorage12gbram256gbinternalmemorydisplay1564cm62"
+                    }
+                },
+                {
+                    "retailer": "Reliance Digital",
+                    "title": "Buy Samsung Galaxy S25 5G 256 GB, 12 GB RAM, Navy, Mobile Phone at Reliance Digital",
+                    "url": "https://reliancedigital.in/product/samsung-galaxy-s25-5g-256-gb-12-gb-ram-navy-mobile-phone-m6ao1k-8852481?internal_source=search_results",
+                    "snippet": "Phone Network & Inter-device Connectivity\n- Bluetooth\n- Bluetooth Version\n\n## Product details\n- Price: 84,999.00 INR",
+                    "verified": false,
+                    "match_status": "needs_review",
+                    "match_reasons": [
+                        "Requested colour could not be confirmed."
+                    ],
+                    "observed_specs": {
+                        "ram": 12,
+                        "storage_values": [
+                            256
+                        ],
+                        "colour_text": "buysamsunggalaxys255g256gb12gbramnavymobilephoneatreliancedigitalphonenetworkinterdeviceconnectivitybluetoothbluetoothversionproductdetailsprice8499900inr"
+                    }
+                },
+                {
+                    "retailer": "Reliance Digital",
+                    "title": "Buy Samsung Galaxy S25 5G 256 GB, 12 GB RAM, Blueblack, Mobile Phone at Reliance Digital",
+                    "url": "https://reliancedigital.in/product/samsung-galaxy-s25-5g-256-gb-12-gb-ram-blueblack-mobile-phone-m6rjuy-8878143",
+                    "snippet": "Blueblack\n##### Internal Storage: 256 GB\n### Delivery Related\n### Key Features\n- Storage: 12 GB RAM, 256 GB Internal Memory\n- Display: 15.64 cm (6.2 inch), 2340 x 1080 Resolution, FHD+\n- Rear",
+                    "verified": false,
+                    "match_status": "needs_review",
+                    "match_reasons": [
+                        "Requested colour could not be confirmed."
+                    ],
+                    "observed_specs": {
+                        "ram": 12,
+                        "storage_values": [
+                            256
+                        ],
+                        "colour_text": "buysamsunggalaxys255g256gb12gbramblueblackmobilephoneatreliancedigitalblueblackinternalstorage256gbdeliveryrelatedkeyfeaturesstorage12gbram256gbinternalmemorydisplay1564cm62inch2340x1080resolutionfhdrear"
+                    }
+                }
+            ]
+        }
+    }
+}
